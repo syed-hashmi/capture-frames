@@ -1,0 +1,29 @@
+.login-container {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.credential-container {
+    width: min(200px, 100%);
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    row-gap: 3px;
+    max-width: 200px;
+    
+
+}
+
+:host{
+    height: 100%;
+}
+ 

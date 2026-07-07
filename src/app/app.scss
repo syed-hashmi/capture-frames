@@ -1,0 +1,13 @@
+.app-comp{
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;  
+}
+ 
+footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

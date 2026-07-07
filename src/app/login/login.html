@@ -1,0 +1,16 @@
+<div class="login-container">
+    <div class="credential-container">
+
+        <div>
+            <form [formGroup]="loginForm" class="login-form">
+                <label>User Name:</label>
+                <input formControlName="userName" type="text">
+                <br />
+                <label>password:</label>
+                <input formControlName="password" type="password">
+                <br />
+                <button type="button" (click)="login()">Login</button>
+            </form>
+        </div>
+    </div>
+</div>
